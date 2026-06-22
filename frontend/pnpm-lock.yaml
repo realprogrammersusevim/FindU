@@ -165,8 +165,8 @@ dependencies:
     specifier: 2.7.1
     version: 2.7.1
   react-router:
-    specifier: 7.13.0
-    version: 7.13.0(react-dom@18.3.1)(react@18.3.1)
+    specifier: 7.15.1
+    version: 7.15.1(react-dom@18.3.1)(react@18.3.1)
   react-slick:
     specifier: 0.31.0
     version: 0.31.0(react-dom@18.3.1)(react@18.3.1)
@@ -3581,8 +3581,8 @@ packages:
     resolution: {integrity: sha512-Q+u+nOH87PzjqGFd2PgTcmLpHPZnCmUPREHYoNBc8dwJv6fi51p9U6hqwG8g/T8MN86HrFjrU+uQU6yvETU7cA==}
     dev: false
 
-  /react-router@7.13.0(react-dom@18.3.1)(react@18.3.1):
-    resolution: {integrity: sha512-PZgus8ETambRT17BUm/LL8lX3Of+oiLaPuVTRH3l1eLvSPpKO3AvhAEb5N7ihAFZQrYDqkvvWfFh9p0z9VsjLw==}
+  /react-router@7.15.1(react-dom@18.3.1)(react@18.3.1):
+    resolution: {integrity: sha512-R8rl9HhgikFYoPJymnUtPXWbnDb3oget6lQnfIoupbt61aT9aOhRkDsY2XRhZRyX1Z/8a5sL74fXmFNm3NRK5A==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       react: '>=18'
